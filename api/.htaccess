@@ -1,0 +1,6 @@
+RewriteEngine On
+RewriteBase /library_system/api/
+
+# Route all requests to index.php (the PHP router)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^ index.php [QSA,L]
